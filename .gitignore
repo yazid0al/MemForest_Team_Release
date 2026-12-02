@@ -1,0 +1,17 @@
+# Virtual environments
+.venv/
+.venv_qwen35/
+
+# Python
+__pycache__/
+*.pyc
+
+# Pickled stores / caches
+*.pkl
+.hf_cache/
+
+# Generated run outputs
+artifacts/
+
+# Audit scratch work
+audit/_work/

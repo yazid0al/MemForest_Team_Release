@@ -1,0 +1,61 @@
+{
+  "benchmarks": {
+    "locomo": {
+      "title": "LoCoMo",
+      "columns": {
+        "Baseline 70%": {
+          "Retention": 0.6732069252071113,
+          "Recall@5": 0.4512712053571125,
+          "MRR@10": 0.3047860731699866,
+          "QA F1": 0.14221103045606986,
+          "EM": 0.055295103753587836
+        },
+        "Enhanced (Qwen2.5-3B DPO LoRA)": {
+          "Retention": 1.0,
+          "Recall@5": 0.44966387433702,
+          "MRR@10": 0.3168108911982452,
+          "QA F1": 0.21102121775403598,
+          "EM": 0.0923517621063079
+        },
+        "Enhanced (Qwen3.5-4B SFT+DPO)": {
+          "Retention": 1.0,
+          "Recall@5": 0.5689588464880816,
+          "MRR@10": 0.3989519483968847,
+          "QA F1": 0.2336982549780581,
+          "EM": 0.10269006868483843
+        }
+      }
+    },
+    "longmemeval": {
+      "title": "LongMemEval",
+      "columns": {
+        "Baseline 70%": {
+          "Retention": 0.3404076836216517,
+          "Recall@5": 0.8666666666666667,
+          "MRR@10": 0.8873015873015874,
+          "QA F1": 0.20634920634920637,
+          "EM": 0.2
+        },
+        "Enhanced (Qwen2.5-3B DPO LoRA)": {
+          "Retention": 0.9999232711354582,
+          "Recall@5": 1.0,
+          "MRR@10": 0.9466666666666667,
+          "QA F1": 0.173015873015873,
+          "EM": 0.13333333333333333
+        },
+        "Enhanced (Qwen3.5-4B SFT+DPO)": {
+          "Retention": 1.0,
+          "Recall@5": 0.9333333333333333,
+          "MRR@10": 0.9333333333333333,
+          "QA F1": 0.26634920634920634,
+          "EM": 0.2
+        }
+      }
+    }
+  },
+  "table": "| Benchmark | Metric | Baseline 70% | Enhanced (Qwen2.5-3B DPO LoRA) | Enhanced (Qwen3.5-4B SFT+DPO) |\n|---|---|---|---|---|\n| LoCoMo | Retention | 67.32% | 100.00% | 100.00% |\n| LoCoMo | Recall@5 | 0.4513 | 0.4497 | 0.5690 |\n| LoCoMo | MRR@10 | 0.3048 | 0.3168 | 0.3990 |\n| LoCoMo | QA F1 | 0.1422 | 0.2110 | 0.2337 |\n| LoCoMo | EM | 0.0553 | 0.0924 | 0.1027 |\n| LongMemEval | Retention | 34.04% | 99.99% | 100.00% |\n| LongMemEval | Recall@5 | 0.8667 | 1.0000 | 0.9333 |\n| LongMemEval | MRR@10 | 0.8873 | 0.9467 | 0.9333 |\n| LongMemEval | QA F1 | 0.2063 | 0.1730 | 0.2663 |\n| LongMemEval | EM | 0.2000 | 0.1333 | 0.2000 |",
+  "sources": {
+    "baseline_report": "C:\\MemForest_Local\\artifacts\\full_paper_benchmarks_7b_reader.json",
+    "qwen35_report": "C:\\MemForest_Local\\artifacts\\qwen35_4b_sft_dpo_benchmarks.json"
+  }
+}
